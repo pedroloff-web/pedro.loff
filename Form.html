@@ -1,0 +1,309 @@
+@media (max-width:768px){
+
+  .tamanho{
+    width: 70%;
+    height: auto;
+  }
+
+  .item{
+    min-width:150px;
+    height:150px;
+  }
+
+  .lista{
+    float: none;         /* muda comportamento */
+    text-align: right;  /* centraliza menu */
+    margin-top: 20px;
+    list-style: none;
+  }
+
+  .set{
+   width: 100%;
+   height: 150px;
+  }
+
+  /* SECTION */
+.secao{
+  width: 100%;
+  padding: 40px 5%;
+}
+
+/* CONTEÚDO FLEX */
+.conteudo{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* 🔥 ESSENCIAL */
+  justify-content: center;
+}
+
+/* ITENS */
+.box{
+  flex: 1000 199 300px; /* cresce, encolhe, base */
+  max-width: 400px;
+  height: 200px;
+  background: rgba(255, 0, 0, 0);
+
+}
+
+.Tam{
+  max-width: 100%;
+  background-color: blue;
+}
+
+#GAL{
+  background-color: white;
+  overflow:hidden;
+  display:block;
+}
+.Gresp{
+  width: auto;
+
+}
+form{
+  float: left;
+  width: 40%;
+  height: 50%;
+  padding: 0 0 0 2px;
+
+}
+
+}
+
+
+footer{
+
+  background-color: #ff0000;
+  min-height: 80px;
+  width: 100%;
+  clear: both;
+}
+
+
+.coluna {
+  float: left;
+  padding: 0 5%;
+  position: relative;
+}
+
+.direita{
+  float: right;
+}
+
+.esquerda{
+  float:left ;
+  bottom: 100%;  
+}
+
+/* 🔥 RESET */
+html, body{
+  margin: 0;
+  background-color: #350000;
+}
+
+/* 🔥 IMAGEM DE FUNDO REAL */
+#imagem_fundo {
+  background: url("fundo.jpg") no-repeat center;
+  background-size: cover;
+  height: 100vh;
+  width: 100%;
+  position: relative;
+}
+
+/* 🔥 HEADER POR CIMA DA IMAGEM */
+header{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 130px;
+
+  background: linear-gradient(to bottom, #000000, #ff110000);
+  z-index: 10;
+}
+
+#logo {
+  width: 86px;
+  position: absolute;
+  top: 23px;
+  margin-left: 5%;
+}
+
+#menu {
+  float: right;
+  margin-right: 5%;
+  list-style: none;
+  margin-top: 42.5px;
+}
+
+li {
+  float: left;
+  padding: 20 12 20 140;
+  color: white;
+}
+/*#PROJETOS{
+  
+}
+#CONTATOS{
+
+}
+#SOBRE{
+
+}
+li:hover {
+
+  -background-color: #01AAEA;
+}*/
+
+#Log{
+  background-color: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline #22c566 ;  
+  font-family: Verdana, Tahoma, sans-serif;
+
+ 
+
+}
+
+.Cwhite{
+  color: white;
+}
+
+
+.CarSection{
+  align-items:flex-start;
+  float: right;
+  height: 40%;
+}
+
+.bordRedonda{
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+}
+
+#divDcor{
+  background-color:#740202 ;
+}
+
+.container{
+  max-width:800px;
+  margin: auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  
+}
+
+.control{
+  background-color: rgb(255, 0, 0);
+  border: 0px;
+  font-size:34px;
+  line-height:1;
+  cursor:pointer;
+  width:46px;
+  height:46px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  user-select:none;
+}
+
+
+
+.junto{
+  width:40%;
+}
+
+.agrop{
+  width: 40%;
+}
+
+.dois {
+  width: 40%;
+  float: left;
+}
+
+.arrow-left {
+  left: 10px;
+}
+
+.arrow-right {
+  right: 10px;
+}
+
+.control:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.gallery-wrapper{
+  overflow:hidden;
+  flex:1;
+  margin-left: 17%;
+  margin-top: 5%;
+  
+}
+
+.gallery{
+  display:flex;
+  gap:17px;
+  transition:transform 0.45s cubic-bezier(.2,.9,.2,1);
+  will-change:transform;
+  align-items:center;
+  
+}
+
+.item1{
+  min-width:250px;
+  height:268px;
+  flex-shrink:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:0px;
+  background:linear-gradient(135deg,#4d110dbc,#22c566);
+  color:rgb(230, 50, 50);
+  font-weight:700;
+  font-size:20px;
+  box-shadow:0 6px 18px rgba(16, 78, 203, 0.06);
+  transition:transform .28s ease, box-shadow .28s ease, opacity .28s ease;
+  opacity:1;
+}
+
+.quebraTexto{
+  overflow:hidden;
+  display:block;
+}
+
+.photo{ 
+  width:100%; 
+  height:100%; 
+  object-fit:cover; 
+  display:block; 
+  border-radius:200px; 
+}
+
+form{
+  float: left;
+  width: 40%;
+  height: auto;
+  padding: 0 0 0 2;
+  
+
+}
+
+
+#GAL{
+  background-color: white;
+  overflow:hidden;
+  display:block;
+  height: 50%;
+  width: 40%;
+}
+
+.current-item{
+  transform:scale(1.06);
+  opacity:1;
+  box-shadow:0 18px 40px rgba(20,30,50,0.12);
+}
